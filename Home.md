@@ -1,0 +1,71 @@
+# OPAQ C1
+
+* How to update the firmware on Windows
+
+First download the [esptool.exe](http://) and the current [opaq c1 firmware](http://). Next, please type in the windows command prompt,
+`esptool.exe -vv -cd nodemcu -cb 115200 -cp COM3 -ca 0x00000 -cf opaqv101.bin`, replacing _opaqv101.bin_ by  the proper downloaded file name.
+
+The result should be something like
+
+```
+esptool v0.4.6 - (c) 2014 Ch. Klippel <ck@atelier-klippel.de>
+        setting board to nodemcu
+        setting baudrate from 115200 to 115200
+        setting port from COM1 to COM3
+        setting address from 0x00000000 to 0x00000000
+        espcomm_upload_file
+        stat opaqv101.bin success
+        setting serial port timeouts to 1000 ms
+opening bootloader
+resetting board
+trying to connect
+        flush start
+        setting serial port timeouts to 1 ms
+        setting serial port timeouts to 1000 ms
+        flush complete
+        espcomm_send_command: sending command header
+        espcomm_send_command: sending command payload
+        read 0, requested 1
+trying to connect
+        flush start
+        setting serial port timeouts to 1 ms
+        setting serial port timeouts to 1000 ms
+        flush complete
+        espcomm_send_command: sending command header
+        espcomm_send_command: sending command payload
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_send_command: receiving 2 bytes of data
+        espcomm_open
+Uploading 389296 bytes from opaqv101.bin to flash at 0x00000000
+        erasing flash
+        size: 05f0b0 address: 000000
+        first_sector_index: 0
+        total_sector_count: 96
+        head_sector_count: 16
+        adjusted_sector_count: 80
+        adjusted_size: 050000
+        espcomm_send_command: sending command header
+        espcomm_send_command: sending command payload
+        setting serial port timeouts to 10000 ms
+        setting serial port timeouts to 1000 ms
+        espcomm_send_command: receiving 2 bytes of data
+        writing flash
+.............................................................................................................................................................................................................................................................................................................................................................................................
+starting app without reboot
+        espcomm_send_command: sending command header
+        espcomm_send_command: sending command payload
+        espcomm_send_command: receiving 2 bytes of data
+closing bootloader
+        flush start
+        setting serial port timeouts to 1 ms
+        setting serial port timeouts to 1000 ms
+        flush complete
+```
+
+**Enjoy your new firmware.**
