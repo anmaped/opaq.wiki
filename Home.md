@@ -3,7 +3,7 @@
 * How to configure client mode on Opaq C1?
 
 First save the current settings. Note that settings can be erased if deep modifications are performed on the new firmware. Then, flash the _opaq c1 firmware_ 1.0.2 or greater (see below). After that, please connect the host platform to the opaq access point (commonly, opaq-XXXX) and type in the web browser
-`http://<IP>\global?clientssid=<SSID>&clientpwd=<PWD>`
+`http://<IP>/global?clientssid=<SSID>&clientpwd=<PWD>`
 replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with the desired ssid and the `<PWD>` with the desired password.
 
 The message "_Client enabled._" should be dispalyed.
