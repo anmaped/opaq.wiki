@@ -7,7 +7,7 @@ First save the current settings. Note that settings can be erased if deep modifi
 replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with the desired ssid and the `<PWD>` with the desired password.
 
 The message "_Client enabled._" should be dispalyed.
-Note that the opaq C1 will reinitialize automatically. Finally, verify if the opaq is registered in the target access point using its web configuration page and save the assigned ip address by the target DHCP server. Opaq C1 firmware uses DHCP.
+Note that the opaq C1 will reinitialize automatically. Finally, verify if the opaq is registered in the target access point using its web configuration page and save the assigned ip address by the target DHCP server. Opaq should be ready in `http://<IP>`.
 
 * How to update the Opaq C1 firmware on Windows ?
 
