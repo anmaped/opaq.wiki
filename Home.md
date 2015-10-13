@@ -3,7 +3,8 @@
 * How to update the Opaq C1 firmware on Windows ?
 
 First download the [esptool.exe](https://github.com/anmaped/opaq/raw/dev/tools/esptool/0.4.6/esptool.exe) and the current [opaq c1 firmware](https://github.com/anmaped/opaq/raw/dev/tools/binaries/opaqv101.bin). Next, please type in the windows command prompt,
-`esptool.exe -vv -cd nodemcu -cb 115200 -cp COM3 -ca 0x00000 -cf opaqv101.bin`, replacing _opaqv101.bin_ by  the proper downloaded file name.
+`esptool.exe -vv -cd nodemcu -cb 115200 -cp COM3 -ca 0x00000 -cf opaqv101.bin`, replacing _opaqv101.bin_ by  the proper downloaded file name, and COM3 by the proper COM port assigned to the opaq device.
+Note that the _opaq C3_ need to be in programming mode. Release the one button before power it and npress the button one or more seconds after the initialization.
 
 The result should be something like
 
