@@ -1,5 +1,11 @@
 # OPAQ C1
 
+* How to configure client mode on Opaq C1?
+
+First save the current settings. Note that settings can be erased if deep modifications are performed on the new firmware. Then, flash the _opaq c1 firmware_ 1.0.2 or greater (see below). After that, please connect the host platform to the opaq access point (commonly, opaq-XXXX) and type
+`<IP>\global?clientssid=<SSID>&clientpwd=<PWD>`
+replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with the desired ssid and the `<PWD>` with the desired password. Note that case the opaq access point is using authentication this method could be employed securely. 
+
 * How to update the Opaq C1 firmware on Windows ?
 
 First download the [esptool.exe](https://github.com/anmaped/opaq/raw/dev/tools/esptool/0.4.6/esptool.exe) and the current [opaq c1 firmware](https://github.com/anmaped/opaq/raw/dev/tools/binaries/opaqv101.bin). Next, please type in the windows command prompt,
