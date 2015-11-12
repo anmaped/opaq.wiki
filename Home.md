@@ -83,7 +83,7 @@ closing bootloader
 
 
 *External compatible devices:
-![Opaq Frame](../../tools/images/lp_sample.jpeg?raw=true "Opaq Frame")
+![Opaq Frame](https://github.com/anmaped/opaq/raw/dev/tools/images/lp_sample.jpeg "Opaq Frame")
 - Light
   * two channel Zetlight Lancia aquarium series dimmers (more details [here](http://www.zetlight.com/))
 - Power outlets
