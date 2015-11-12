@@ -82,8 +82,8 @@ closing bootloader
 **Enjoy your new firmware.**
 
 
-* What are the external compatible devices?
-
+* What are the external Opac C1 compatible devices?
+For now we have two supported devices such as:
 ![Opaq Frame](https://github.com/anmaped/opaq/raw/dev/tools/images/lp_sample.jpeg "Opaq Frame")
 - Light
   * two channel Zetlight Lancia aquarium series dimmers (more details [here](http://www.zetlight.com/))
