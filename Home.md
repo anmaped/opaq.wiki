@@ -1,6 +1,6 @@
 # OPAQ C1
 
-* How to configure client mode on Opaq C1?
+### How to configure client mode on Opaq C1?
 
 First save the current settings. Note that settings can be erased if deep modifications have been performed on the new firmware release. Second, flash the _opaq c1 firmware_ 1.0.2 or greater (see below). After that, please connect the host platform to the opaq access point (commonly, opaq-XXXX) and type in the web browser
 `http://<IP>/global?clientssid=<SSID>&clientpwd=<PWD>`
@@ -9,7 +9,7 @@ replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with th
 The message "_Client enabled._" should be dispalyed.
 Note that the opaq C1 will reinitialize automatically. Finally, verify if the opaq is registered in the target access point using its web configuration page and save the assigned ip address by the target DHCP server. Opaq should be ready in `http://<newIP>`. Case the operation is unsuccessful the opaq C1 will return into the AP mode approximately after 1 minute.
 
-* How to update the Opaq C1 firmware on Windows ?
+### How to update the Opaq C1 firmware on Windows ?
 
 First download the [esptool.exe](https://github.com/anmaped/opaq/raw/dev/tools/esptool/0.4.6/esptool.exe) and the current [opaq c1 firmware](https://github.com/anmaped/opaq/raw/dev/tools/binaries/opaqv103.bin). Next, please type in the windows command prompt,
 `esptool.exe -vv -cd nodemcu -cb 115200 -cp COM3 -ca 0x00000 -cf opaqv101.bin`, replacing _opaqv101.bin_ by  the proper downloaded file name, and COM3 by the proper COM port assigned to the opaq device.
@@ -82,7 +82,7 @@ closing bootloader
 **Enjoy your new firmware.**
 
 
-* What are the external Opac C1 compatible devices?
+### What are the external Opac C1 compatible devices?
 
 For now we have two supported devices such as:
 ![Opaq Frame](https://github.com/anmaped/opaq/raw/dev/tools/images/lp_sample.jpeg "Opaq Frame")
