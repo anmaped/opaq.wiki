@@ -83,6 +83,7 @@ closing bootloader
 
 
 * What are the external Opac C1 compatible devices?
+
 For now we have two supported devices such as:
 ![Opaq Frame](https://github.com/anmaped/opaq/raw/dev/tools/images/lp_sample.jpeg "Opaq Frame")
 - Light
