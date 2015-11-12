@@ -82,7 +82,8 @@ closing bootloader
 **Enjoy your new firmware.**
 
 
-*External compatible devices:
+* What are the external compatible devices?
+
 ![Opaq Frame](https://github.com/anmaped/opaq/raw/dev/tools/images/lp_sample.jpeg "Opaq Frame")
 - Light
   * two channel Zetlight Lancia aquarium series dimmers (more details [here](http://www.zetlight.com/))
