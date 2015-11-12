@@ -80,3 +80,11 @@ closing bootloader
 ```
 
 **Enjoy your new firmware.**
+
+
+*External compatible devices:
+![Opaq Frame](/tools/images/lp_sample.jpeg?raw=true "Opaq Frame")
+- Light
+  * two channel Zetlight Lancia aquarium series dimmers (more details [here](http://www.zetlight.com/))
+- Power outlets
+  * Chacon RF power sockets (more information [here](http://www.chacon.be/))
