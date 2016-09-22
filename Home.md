@@ -1,7 +1,7 @@
 # OPAQ C1
 
 ### How to manually update the Opaq c1 system files?
-First, type `http://<IP>/rcv` to access the recovery page from your local network. After that please upload the file [opaqc1-www-vXXX.tar](https://github.com/anmaped/opaq/raw/dev/data/binaries/opaqc1-www-v002.tar) by clicking the update button on the filesystem section. `XXX` means the current version that shall be greater or equal to 002. After that please wait a minute or more. Enjoy, your Opaq c1 is now ready if the successful message has been displayed.
+First, type `http://<IP>/rcv` to access the recovery page from your local network. After that please upload the file [opaqc1-www-vXXX.tar](https://github.com/anmaped/opaq/raw/dev/data/binaries/opaqc1-www-v002.tar) by clicking the update button on the filesystem section. `XXX` means the current version that shall be greater or equal to 002. After that please wait a minute or more. Enjoy your new Opaq c1 filesystem. It is now ready if the successful message has been displayed.
 
 ### How to update the Opaq C1 firmware on Windows ?
 
