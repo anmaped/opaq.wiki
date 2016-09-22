@@ -1,13 +1,7 @@
 # OPAQ C1
 
-### How to configure client mode on Opaq C1?
-
-First save the current settings. Note that settings can be erased if deep modifications have been performed on the new firmware release. Second, flash the _opaq c1 firmware_ 1.0.2 or greater (see below). After that, please connect the host platform to the opaq access point (commonly, opaq-XXXX) and type in the web browser
-`http://<IP>/global?clientssid=<SSID>&clientpwd=<PWD>`
-replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with the desired ssid, and the `<PWD>` with the desired password.
-
-The message "_Client enabled._" should be dispalyed.
-Note that the opaq C1 will reinitialize automatically. Finally, verify if the opaq is registered in the target access point using its web configuration page and save the assigned ip address by the target DHCP server. Opaq should be ready in `http://<newIP>`. Case the operation is unsuccessful the opaq C1 will return into the AP mode approximately after 1 minute.
+### How to manually update the Opaq c1 system files?
+First, type `http://<IP>/rcv` to access the recovery page from your local network. After that please upload the file [opaqc1-www-vXXX.tar](https://github.com/anmaped/opaq/raw/dev/data/binaries/opaqc1-www-v002.tar) by clicking the update button on the filesystem section. `XXX` means the current version that shall be greater or equal to 002. After that please wait a minute or more. Enjoy, your Opaq c1 is now ready if the successful message has been displayed.
 
 ### How to update the Opaq C1 firmware on Windows ?
 
@@ -80,6 +74,15 @@ closing bootloader
 ```
 
 **Enjoy your new firmware.**
+
+### How to configure client mode on Opaq C1?
+
+First save the current settings. Note that settings can be erased if deep modifications have been performed on the new firmware release. Second, flash the _opaq c1 firmware_ 1.0.2 or greater (see below). After that, please connect the host platform to the opaq access point (commonly, opaq-XXXX) and type in the web browser
+`http://<IP>/global?clientssid=<SSID>&clientpwd=<PWD>`
+replacing the `<IP>` by the opaq ip (usually, 192.168.4.1), the `<SSID>` with the desired ssid, and the `<PWD>` with the desired password.
+
+The message "_Client enabled._" should be dispalyed.
+Note that the opaq C1 will reinitialize automatically. Finally, verify if the opaq is registered in the target access point using its web configuration page and save the assigned ip address by the target DHCP server. Opaq should be ready in `http://<newIP>`. Case the operation is unsuccessful the opaq C1 will return into the AP mode approximately after 1 minute.
 
 
 ### What are the external Opac C1 compatible devices?
